@@ -189,7 +189,7 @@ export default function ProductionDocument({ production, fabricsUsed, garmentTem
                   <p className="text-sm text-muted-foreground mt-1">Waste Reduced</p>
                 </div>
                 <div className="text-center p-4 bg-primary/10 rounded-modern">
-                  <p className="text-3xl font-bold text-primary">${costSavings.toFixed(0)}</p>
+                  <p className="text-3xl font-bold text-primary">₹{costSavings.toFixed(0)}</p>
                   <p className="text-sm text-muted-foreground mt-1">Cost Savings</p>
                 </div>
                 <div className="text-center p-4 bg-secondary/10 rounded-modern">

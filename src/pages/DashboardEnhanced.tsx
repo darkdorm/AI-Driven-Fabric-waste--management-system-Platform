@@ -9,7 +9,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Skeleton } from '@/components/ui/skeleton';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
-import { Package, TrendingUp, Leaf, DollarSign, Scissors, AlertCircle, CheckCircle, Sparkles, Shirt } from 'lucide-react';
+import { Package, TrendingUp, Leaf, IndianRupee, Scissors, AlertCircle, CheckCircle, Sparkles, Shirt } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 
@@ -385,11 +385,11 @@ export default function DashboardEnhanced() {
           <Card className="glass-card card-warning hover-glow slide-in-up delay-500 shimmer rounded-modern elevation-3">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium">Cost Reduction</CardTitle>
-              <DollarSign className="h-4 w-4 text-warning glow" />
+              <IndianRupee className="h-4 w-4 text-warning glow" />
             </CardHeader>
             <CardContent>
               <div className="text-2xl font-bold text-warning">
-                ${stats?.costReduction.toFixed(2) || 0}
+                ₹{stats?.costReduction.toFixed(2) || 0}
               </div>
               <p className="text-xs text-warning mt-1">
                 Total savings

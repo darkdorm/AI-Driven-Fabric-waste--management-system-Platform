@@ -18,7 +18,7 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, Di
 import { Badge } from '@/components/ui/badge';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useToast } from '@/hooks/use-toast';
-import { Plus, ClipboardList, Leaf, DollarSign } from 'lucide-react';
+import { Plus, ClipboardList, Leaf, IndianRupee } from 'lucide-react';
 
 export default function ProductionTracking() {
   const { user } = useAuth();
@@ -367,10 +367,10 @@ export default function ProductionTracking() {
         <Card className="glass-card rounded-modern elevation-3 hover-glow slide-in-up">
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
             <CardTitle className="text-sm font-medium">Cost Saved</CardTitle>
-            <DollarSign className="h-4 w-4 text-secondary" />
+            <IndianRupee className="h-4 w-4 text-secondary" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold text-secondary">${totalCostReduction.toFixed(2)}</div>
+            <div className="text-2xl font-bold text-secondary">₹{totalCostReduction.toFixed(2)}</div>
             <p className="text-xs text-muted-foreground mt-1 text-lg fade-in delay-100">Total savings</p>
           </CardContent>
         </Card>

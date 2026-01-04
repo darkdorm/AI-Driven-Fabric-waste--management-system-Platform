@@ -11,7 +11,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useToast } from '@/hooks/use-toast';
-import { BarChart3, Plus, TrendingUp, Leaf, DollarSign, Package } from 'lucide-react';
+import { BarChart3, Plus, TrendingUp, Leaf, IndianRupee, Package } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 
 function getWeekDates(date: Date): { start: string; end: string } {
@@ -232,11 +232,11 @@ export default function WeeklyReports() {
                     </div>
 
                     <div className="flex items-start gap-3 p-3 rounded-lg bg-accent">
-                      <DollarSign className="w-5 h-5 text-secondary mt-0.5" />
+                      <IndianRupee className="w-5 h-5 text-secondary mt-0.5" />
                       <div>
                         <p className="text-sm text-muted-foreground">Cost Reduction</p>
                         <p className="text-xl font-bold text-secondary">
-                          ${report.total_cost_reduction.toFixed(2)}
+                          ₹{report.total_cost_reduction.toFixed(2)}
                         </p>
                       </div>
                     </div>

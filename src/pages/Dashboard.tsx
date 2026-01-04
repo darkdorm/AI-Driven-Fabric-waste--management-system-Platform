@@ -4,7 +4,7 @@ import { getDashboardStats, getAvailableFabrics, getProductionRecords } from '@/
 import type { DashboardStats, Fabric, ProductionRecord } from '@/types/types';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
-import { Package, TrendingUp, Scissors, DollarSign, Leaf, BarChart3 } from 'lucide-react';
+import { Package, TrendingUp, Scissors, IndianRupee, Leaf, BarChart3 } from 'lucide-react';
 import { Progress } from '@/components/ui/progress';
 
 export default function Dashboard() {
@@ -125,11 +125,11 @@ export default function Dashboard() {
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
             <CardTitle className="text-sm font-medium">Cost Reduction</CardTitle>
-            <DollarSign className="h-4 w-4 text-secondary" />
+            <IndianRupee className="h-4 w-4 text-secondary" />
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold text-secondary">
-              ${stats?.costReduction.toFixed(2) || 0}
+              ₹{stats?.costReduction.toFixed(2) || 0}
             </div>
             <p className="text-xs text-muted-foreground mt-1">
               Total savings
