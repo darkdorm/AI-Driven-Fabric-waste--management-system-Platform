@@ -7,6 +7,7 @@ import {
   Package, 
   Users,
   Sparkles, 
+  Scan,
   ClipboardList, 
   BarChart3, 
   Settings,
@@ -25,6 +26,7 @@ interface MainLayoutProps {
 const navigation = [
   { name: 'Dashboard', dataTour: 'sidebar-dashboard', href: '/', icon: LayoutDashboard },
   { name: 'Fabric Inventory', dataTour: 'sidebar-inventory', href: '/inventory', icon: Package },
+  { name: 'AI Fabric Scanner', dataTour: 'sidebar-ai-scanner', href: '/ai-scanner', icon: Scan },
   { name: 'Customers', dataTour: 'sidebar-customers', href: '/customers', icon: Users },
   { name: 'AI Recommendations', dataTour: 'sidebar-ai', href: '/recommendations', icon: Sparkles },
   { name: 'Production Tracking', dataTour: 'sidebar-production', href: '/production', icon: ClipboardList },

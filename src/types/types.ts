@@ -48,8 +48,23 @@ export interface Fabric {
   notes: string | null;
   entry_date: string;
   is_available: boolean;
+  image_url: string | null;
+  ai_analyzed: boolean;
+  ai_dimensions: string | null;
+  ai_shape_description: string | null;
+  ai_confidence: number | null;
   created_at: string;
   updated_at: string;
+}
+
+export interface AIGarmentVisualization {
+  id: string;
+  user_id: string;
+  garment_type: string;
+  fabric_ids: string[];
+  prompt: string;
+  generated_image_url: string;
+  created_at: string;
 }
 
 export interface GarmentTemplate {

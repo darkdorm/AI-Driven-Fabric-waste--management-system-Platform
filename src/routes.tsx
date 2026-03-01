@@ -2,6 +2,7 @@ import DashboardEnhanced from './pages/DashboardEnhanced';
 import FabricInventory from './pages/FabricInventory';
 import Customers from './pages/Customers';
 import AIRecommendations from './pages/AIRecommendations';
+import AIFabricScanner from './pages/AIFabricScanner';
 import ProductionTracking from './pages/ProductionTracking';
 import WeeklyReports from './pages/WeeklyReports';
 import AdminPanel from './pages/AdminPanel';
@@ -26,6 +27,11 @@ const routes: RouteConfig[] = [
     name: 'Fabric Inventory',
     path: '/inventory',
     element: <FabricInventory />
+  },
+  {
+    name: 'AI Fabric Scanner',
+    path: '/ai-scanner',
+    element: <AIFabricScanner />
   },
   {
     name: 'Customers',

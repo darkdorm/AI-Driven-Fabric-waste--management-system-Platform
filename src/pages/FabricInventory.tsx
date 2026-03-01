@@ -94,6 +94,11 @@ export default function FabricInventory() {
         notes: formData.notes || null,
         entry_date: formData.entry_date,
         is_available: true,
+        image_url: null,
+        ai_analyzed: false,
+        ai_dimensions: null,
+        ai_shape_description: null,
+        ai_confidence: null,
       };
 
       if (editingFabric) {
